@@ -12,16 +12,14 @@ class SegundaActivity : AppCompatActivity() {
 
         val txtResultadoTitulo = findViewById<TextView>(R.id.txtResultadoTitulo)
         val txtResultadoAutor = findViewById<TextView>(R.id.txtResultadoAutor)
-        val txtResultadoAno = findViewById<TextView>(R.id.txtResultadoAno)
         val btnVoltar = findViewById<Button>(R.id.btnVoltar)
 
         val tituloRecebido = intent.getStringExtra("TITULO_LIVRO")
         val autorRecebido = intent.getStringExtra("AUTOR_LIVRO")
-        val anoRecebido = intent.getStringExtra("ANO_LIVRO")
 
-        txtResultadoTitulo.text = "Título: $tituloRecebido"
-        txtResultadoAutor.text = "Autor: $autorRecebido"
-        txtResultadoAno.text = "Ano: $anoRecebido"
+
+        txtResultadoTitulo.text = "titulo: $tituloRecebido"
+        txtResultadoAutor.text = "autor:  $autorRecebido"
 
         btnVoltar.setOnClickListener {
             finish()
